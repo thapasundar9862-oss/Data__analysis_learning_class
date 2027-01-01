@@ -62,6 +62,4 @@ This repository documents my journey of learning and practicing Python libraries
 <br>
 Learning through practice, experimentation, and continuous improvement.
 
----
-
 **Learn. Practice. Analyze. Improve.**
